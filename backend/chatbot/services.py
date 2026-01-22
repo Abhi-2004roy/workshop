@@ -4,7 +4,6 @@ import os
 from dotenv import load_dotenv
 def get_gemini_response(user_message):
     """Get response from Gemini AI"""
-    api_key = os.getenv("AIzaSyCDz_6ocPHih_OlDExR5KmA_gOb4EIohfs")
     api_key = settings.GEMINI_API_KEY
     if not api_key:
         raise ValueError("GEMINI_API_KEY is not set in settings")
